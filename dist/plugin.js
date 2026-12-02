@@ -20,7 +20,7 @@ var IdentixiaFaceSdkCapacitor = (function (exports, core) {
         }
         return raw;
     }
-    /** Identixia Face LX 1.3.0 — same surface as Flutter / React Native. */
+    /** Identixia Face SDK 1.3.0 — same surface as Flutter / React Native. */
     const IdentixiaFaceSdk = {
         initialize: (licenseKey = '', threadCount = 0) => invoke('initialize', { licenseKey, threadCount }),
         close: () => invoke('close'),

@@ -1,4 +1,4 @@
-# @identixia/facesdk-capacitor 1.3.0-beta.4
+# @identixia/facesdk-capacitor 1.3.0-beta.5
 
 Ionic Capacitor **bindings only** for Identixia Face SDK. Natives come from published Maven/SPM packages — not from this repository.
 
@@ -6,12 +6,12 @@ Ionic Capacitor **bindings only** for Identixia Face SDK. Natives come from publ
 | --- | --- |
 | Android | `com.identixia:facesdk-bom:1.3.0` + `facesdk-engine` |
 | iOS | SPM `facesdk-ios` **1.3.0** (`IdentixiaFaceEngine`) via `Package.swift` |
-| This binder | `@identixia/facesdk-capacitor` **1.3.0-beta.4** |
+| This binder | `@identixia/facesdk-capacitor` **1.3.0-beta.5** |
 
 ## Install
 
 ```bash
-npm install github:identixia-IDV/facesdk-ionic-capacitor#v1.3.0-beta.4
+npm install github:identixia-IDV/facesdk-ionic-capacitor#v1.3.0-beta.5
 npx cap sync
 ```
 

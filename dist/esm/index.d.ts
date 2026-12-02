@@ -1,4 +1,4 @@
-/** Identixia Face LX 1.3.0 — same surface as Flutter / React Native. */
+/** Identixia Face SDK 1.3.0 — same surface as Flutter / React Native. */
 export declare const IdentixiaFaceSdk: {
     initialize: (licenseKey?: string, threadCount?: number) => Promise<unknown>;
     close: () => Promise<unknown>;
