@@ -37,7 +37,7 @@ class IdentixiaFaceSdkPlugin : Plugin() {
                     else -> call.resolve(JSObject().put("value", result.toString()))
                 }
             } catch (t: Throwable) {
-                call.reject(t.message ?: "Engine error", t)
+                call.reject(t.message ?: "Engine error", Exception(t))
             }
         }
     }
