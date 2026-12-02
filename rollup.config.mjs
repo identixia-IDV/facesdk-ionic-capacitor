@@ -1,0 +1,23 @@
+import resolve from '@rollup/plugin-node-resolve';
+
+export default {
+  input: 'dist/esm/index.js',
+  output: [
+    {
+      file: 'dist/plugin.cjs.js',
+      format: 'cjs',
+      sourcemap: true,
+      exports: 'named',
+      inlineDynamicImports: true,
+    },
+    {
+      file: 'dist/plugin.js',
+      format: 'iife',
+      name: 'IdentixiaFaceSdkCapacitor',
+      sourcemap: true,
+      inlineDynamicImports: true,
+    },
+  ],
+  plugins: [resolve()],
+  external: ['@capacitor/core'],
+};
