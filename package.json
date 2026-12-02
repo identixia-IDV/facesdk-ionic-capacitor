@@ -1,0 +1,51 @@
+{
+  "name": "@identixia/facesdk-capacitor",
+  "version": "1.3.0-beta.2",
+  "description": "Identixia Face LX 1.3.0-beta.2 for Ionic Capacitor (Android + iOS)",
+  "main": "dist/plugin.cjs.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/esm/index.d.ts",
+  "files": [
+    "android/src/main/",
+    "android/build.gradle",
+    "dist/",
+    "ios/Sources/",
+    "IdentixiaFaceSdkCapacitor.podspec",
+    "Package.swift",
+    "src/"
+  ],
+  "author": "Identixia <contact@identixia.com> (https://identixia.com)",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "capacitor",
+    "ionic",
+    "face-sdk",
+    "liveness",
+    "identixia"
+  ],
+  "scripts": {
+    "build": "npm run clean && tsc && rollup -c rollup.config.mjs",
+    "clean": "rimraf ./dist",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/ios": "^6.2.0",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "rimraf": "^5.0.5",
+    "rollup": "^4.9.6",
+    "typescript": "~5.4.5"
+  },
+  "peerDependencies": {
+    "@capacitor/core": ">=6.0.0"
+  },
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  }
+}
