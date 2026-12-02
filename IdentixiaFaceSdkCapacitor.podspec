@@ -1,11 +1,10 @@
 require 'json'
 package = JSON.parse(File.read(File.join(__dir__, 'package.json')))
-
 Pod::Spec.new do |s|
   s.name = 'IdentixiaFaceSdkCapacitor'
   s.version = package['version']
-  s.summary = 'Identixia Face LX Capacitor plugin (bindings only)'
-  s.license = { :type => 'Proprietary', :file => 'LICENSE' }
+  s.summary = 'Identixia Face SDK Capacitor plugin (bindings only)'
+  s.license      = { :type => "Proprietary" }
   s.homepage = 'https://github.com/identixia-IDV/facesdk-ionic-capacitor'
   s.author = { 'Identixia' => 'contact@identixia.com' }
   s.source = { :git => 'https://github.com/identixia-IDV/facesdk-ionic-capacitor.git', :tag => "v#{s.version}" }
