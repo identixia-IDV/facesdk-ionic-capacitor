@@ -1,44 +1,28 @@
-# @identixia/facesdk-capacitor 1.3.0-beta.2
+# @identixia/facesdk-capacitor 1.3.0-beta.3
 
-Identixia **Face LX 1.3.0-beta.2** bindings for **Ionic Capacitor** (Android + iOS).
+Ionic Capacitor **bindings only** for Identixia Face LX. Natives come from published Maven/SPM packages — not from this repository.
+
+| Layer | Package |
+| --- | --- |
+| Android | `com.identixia:facesdk-bom:1.3.0` + `facesdk-engine` |
+| iOS | SPM `facesdk-ios` **1.3.0** (`IdentixiaFaceEngine`) via `Package.swift` |
+| This binder | `@identixia/facesdk-capacitor` **1.3.0-beta.3** |
 
 ## Install
 
 ```bash
-npm install @identixia/facesdk-capacitor
+npm install github:identixia-IDV/facesdk-ionic-capacitor#v1.3.0-beta.3
 npx cap sync
 ```
 
 ### Android
 
-Add GitHub Packages credentials and the BOM in `android/build.gradle`:
-
-```gradle
-implementation platform("com.identixia:facesdk-bom:1.3.0")
-implementation "com.identixia:facesdk-engine"
-```
+Configure GitHub Packages credentials (`gpr.user` / `gpr.key`) for `facesdk-android`.
 
 ### iOS
 
-Add the `facesdk-ios` 1.3.0 SPM package (IdentixiaFaceEngine) to the app target, then `pod install` if using CocoaPods.
+`Package.swift` depends on `facesdk-ios` 1.3.0. Ensure the Capacitor iOS app resolves that SPM product (`IdentixiaFaceEngine`).
 
-## API
+## Demo
 
-Lifecycle: `initialize`, `close`, `getStatus`, `getLicense`, `getCapabilities`, `getVersionInfo`, `getMachineCode`.
-
-Engine: `detect`, `detectLargest`, `extractTemplate`, `compare`, `verify`, `checkLiveness`, `idvCheck`, `identify`.
-
-Sessions: `activeLiveness*`, `tracker*`.
-
-Matches Flutter / React Native Face LX 1.3.0-beta.2 bindings.
-
-## Push
-
-```bash
-git init
-git remote add origin https://github.com/identixia-IDV/facesdk-ionic-capacitor.git
-git add .
-git commit -m "Face LX 1.3.0-beta.2 Ionic Capacitor bindings"
-git push -u origin main
-git tag v1.3.0-beta.2 && git push origin v1.3.0-beta.2
-```
+[face-recognition-liveness-sdk-ionic-capacitor](https://github.com/identixia-IDV/face-recognition-liveness-sdk-ionic-capacitor)

@@ -1,13 +1,8 @@
-node_modules
-.DS_Store
-bin
-obj
-
-# Keep published Face LX iOS natives in the tag
-!ios/Frameworks/
-!ios/Vendor/
-
 node_modules/
+.DS_Store
+bin/
+obj/
+dist/
 lib/
 !facesdk-flutter/lib/
 .dart_tool/
@@ -19,3 +14,8 @@ local.properties
 .idea/
 Pods/
 DerivedData/
+
+# Vendored natives belong in facesdk-ios / facesdk-android releases, not this binder.
+ios/Frameworks/
+ios/Vendor/
+ios/Scripts/fetch_facesdk_ios.sh
