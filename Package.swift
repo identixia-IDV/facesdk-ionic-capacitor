@@ -5,7 +5,7 @@ let package = Package(
     platforms: [.iOS(.v15)],
     products: [.library(name: "IdentixiaFaceSdkCapacitor", targets: ["IdentixiaFaceSdkCapacitor"])],
     dependencies: [
-        .package(url: "https://github.com/identixia-IDV/facesdk-ios.git", exact: "1.3.0"),
+        .package(url: "https://github.com/identixia-IDV/facesdk-ios.git", from: "1.3.2"),
     ],
     targets: [
         .target(
