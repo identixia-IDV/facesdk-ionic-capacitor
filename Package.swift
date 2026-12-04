@@ -12,6 +12,8 @@ let package = Package(
             name: "IdentixiaFaceSdkCapacitor",
             dependencies: [
                 .product(name: "IdentixiaFaceEngine", package: "facesdk-ios"),
+                // Ready-made SwiftUI flows, presented by FaceFlowPresenter.
+                .product(name: "IdentixiaFaceUI", package: "facesdk-ios"),
             ],
             path: "ios/Sources"
         ),
